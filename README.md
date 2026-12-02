@@ -9,8 +9,10 @@
 
 ## 💫 About Me
 
+> Computer Science Engineering graduate with hands-on experience in Python, Java, JavaScript, and SQL. I build practical projects, from AI-based face recognition to web apps and games, and I'm now learning React.js and Node.js to grow into full-stack development.
+
 - 🎓 B.E. Computer Science and Engineering, Oxford Engineering College, Trichy (Anna University), 2022–2026
-- 📍 Based in Ariyalur, Tamil Nadu, India (Open To Relocate)
+- 📍 Based in Ariyalur, Tamil Nadu, India
 - 🌱 Currently learning: **React.js • Node.js**
 - 💼 Open to **fresher / entry-level roles** in software development
 - ⚡ Fun fact: I love building things that solve real problems, like finding missing persons using AI
@@ -44,8 +46,7 @@
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Salesforce](https://img.shields.io/badge/Salesforce_CRM-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
+![MS Excel](https://img.shields.io/badge/MS_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
 **Learning:** ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
@@ -69,8 +70,8 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sabarinathan1310&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sabarinathan1310&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="Top Languages" />
+  <img height="180" src="https://raw.githubusercontent.com/sabarinathan1310/sabarinathan1310/main/profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub Stats" />
+  <img height="180" src="https://raw.githubusercontent.com/sabarinathan1310/sabarinathan1310/main/profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Top Languages by Commits" />
 </p>
 
 ---
