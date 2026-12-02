@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Sabarinathan K 👋</h1>
-<h3 align="center">Computer Science Engineer (B.E. CSE, 2026) | Python • Java • Web Development</h3>
+<h3 align="center">Computer Science Engineer (B.E. CSE) | Python • Java • Web Development</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Fresher+Software+Developer;Python+%7C+Java+%7C+JavaScript+%7C+SQL;Open+to+Full-Time+Opportunities" alt="Typing SVG" />
@@ -11,8 +11,8 @@
 
 > Computer Science Engineering graduate with hands-on experience in Python, Java, JavaScript, and SQL. I build practical projects, from AI-based face recognition to web apps and games, and I'm now learning React.js and Node.js to grow into full-stack development.
 
-- 🎓 B.E. Computer Science and Engineering, Oxford Engineering College, Trichy (Anna University), 2022–2026
-- 📍 Based in Ariyalur, Tamil Nadu, India
+- 🎓 B.E. Computer Science and Engineering, Oxford Engineering College, Trichy (Anna University)
+- 📍 Based in Ariyalur, Tamil Nadu, India (Open TO Relocate)
 - 🌱 Currently learning: **React.js • Node.js**
 - 💼 Open to **fresher / entry-level roles** in software development
 - ⚡ Fun fact: I love building things that solve real problems, like finding missing persons using AI
