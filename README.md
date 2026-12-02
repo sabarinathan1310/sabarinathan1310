@@ -10,7 +10,7 @@
 ## 💫 About Me
 
 - 🎓 B.E. Computer Science and Engineering, Oxford Engineering College, Trichy (Anna University), 2022–2026
-- 📍 Based in Ariyalur, Tamil Nadu, India
+- 📍 Based in Ariyalur, Tamil Nadu, India (Open To Relocate)
 - 🌱 Currently learning: **React.js • Node.js**
 - 💼 Open to **fresher / entry-level roles** in software development
 - ⚡ Fun fact: I love building things that solve real problems, like finding missing persons using AI
@@ -69,8 +69,8 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sabarinathan1310&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sabarinathan1310&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sabarinathan1310&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sabarinathan1310&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="Top Languages" />
 </p>
 
 ---
