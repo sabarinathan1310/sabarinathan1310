@@ -12,7 +12,7 @@
 > Computer Science Engineering graduate with skilled in Python, Java, JavaScript, and SQL. I build practical projects, from AI-based face recognition to web apps and games, and I'm now learning Node.js to grow into full-stack development.
 
 - 🎓 B.E. Computer Science and Engineering, Oxford Engineering College, Trichy (Anna University)
-- 📍 Based in Ariyalur, Tamil Nadu, India (Open tO Relocate)
+- 📍 Based in Ariyalur, Tamil Nadu, India (Open to Relocate)
 - 🌱 Currently learning: **Node.js**
 - 💼 Open to **fresher / entry-level roles** in software development
 - ⚡ Fun fact: I love building things that solve real problems, like finding missing persons using AI
@@ -51,19 +51,6 @@
 **Learning:** ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-basics-orange?style=for-the-badge)
-
----
-
-## 🚀 Featured Projects
-
-| Project | Description | Tech |
-|---|---|---|
-| 🔍 **Face Recognition for Missing Persons** | AI system that matches faces to help identify missing persons | Python, Machine Learning |
-| 🍽️ **HS Caterings Website** | Business website for a catering service, built with WordPress + Elementor | WordPress, Elementor |
-| 🐍 **Snake Game** | Classic snake game with score tracking, pause/resume and game-over logic, drawn on HTML5 Canvas | HTML, CSS, JavaScript |
-| 🎮 **Breakout & Pong Games** | Classic arcade games built from scratch | Python |
-
-> 📂 More projects, certifications and my resume: **[sabari-k.netlify.app](https://sabari-k.netlify.app/)**
 
 ---
 
