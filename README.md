@@ -9,11 +9,11 @@
 
 ## 💫 About Me
 
-> Computer Science Engineering graduate with hands-on experience in Python, Java, JavaScript, and SQL. I build practical projects, from AI-based face recognition to web apps and games, and I'm now learning React.js and Node.js to grow into full-stack development.
+> Computer Science Engineering graduate with skilled in Python, Java, JavaScript, and SQL. I build practical projects, from AI-based face recognition to web apps and games, and I'm now learning Node.js to grow into full-stack development.
 
 - 🎓 B.E. Computer Science and Engineering, Oxford Engineering College, Trichy (Anna University)
 - 📍 Based in Ariyalur, Tamil Nadu, India (Open TO Relocate)
-- 🌱 Currently learning: **React.js • Node.js**
+- 🌱 Currently learning: **Node.js**
 - 💼 Open to **fresher / entry-level roles** in software development
 - ⚡ Fun fact: I love building things that solve real problems, like finding missing persons using AI
 
