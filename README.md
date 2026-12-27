@@ -177,7 +177,7 @@
 </p>
 
 <p align="center">
-  <img width="480" src="https://github-readme-streak-stats.herokuapp.com/?user=sabarinathan1310&theme=dark&hide_border=false&border=D4AF37&background=0a0a0a&ring=D4AF37&fire=D4AF37&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=D4AF37&sideLabels=D4AF37&dates=9CA3AF" alt="GitHub Streak" />
+  <img width="480" src="assets/streak.svg" alt="GitHub Streak" />
 </p>
 
 <p align="center">

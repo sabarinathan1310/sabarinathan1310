@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" fill="none">
+  <rect x="0.5" y="0.5" width="494" height="194" rx="8" fill="#0a0a0a" stroke="#D4AF37" stroke-width="1"/>
+
+  <!-- Dividers -->
+  <line x1="165" y1="30" x2="165" y2="165" stroke="#2a2412" stroke-width="1.5"/>
+  <line x1="330" y1="30" x2="330" y2="165" stroke="#2a2412" stroke-width="1.5"/>
+
+  <!-- Left: Total Contributions -->
+  <text x="82.5" y="84" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="28" font-weight="700">105</text>
+  <text x="82.5" y="114" text-anchor="middle" fill="#D4AF37" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13.5" font-weight="600">Total Contributions</text>
+  <text x="82.5" y="138" text-anchor="middle" fill="#9CA3AF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5">Dec 28, 2025 - Present</text>
+
+  <!-- Center: Current Streak Ring + Flame -->
+  <circle cx="247.5" cy="70" r="34" fill="none" stroke="#D4AF37" stroke-width="4.5"/>
+  <circle cx="247.5" cy="36" r="10" fill="#0a0a0a"/>
+  <path d="M247.5 26 C249.5 30 253 32 253 36.5 C253 39.8 250.5 42 247.5 42 C244.5 42 242 39.8 242 36.5 C242 34 243.5 31.5 245 30 C245 32 246.2 33 247 33 C246.2 30.5 246.5 28 247.5 26 Z" fill="#D4AF37"/>
+  <text x="247.5" y="79" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="28" font-weight="700">1</text>
+  <text x="247.5" y="128" text-anchor="middle" fill="#D4AF37" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="700">Current Streak</text>
+  <text x="247.5" y="150" text-anchor="middle" fill="#9CA3AF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5">Dec 27</text>
+
+  <!-- Right: Longest Streak -->
+  <text x="412.5" y="84" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="28" font-weight="700">4</text>
+  <text x="412.5" y="114" text-anchor="middle" fill="#D4AF37" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13.5" font-weight="600">Longest Streak</text>
+  <text x="412.5" y="138" text-anchor="middle" fill="#9CA3AF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5">Dec 14 - Dec 17</text>
+</svg>
