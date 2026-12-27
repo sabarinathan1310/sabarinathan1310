@@ -1,7 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="168" height="32" viewBox="0 0 168 32">
-  <rect x="0.5" y="0.5" width="167" height="31" rx="6" fill="#0a0a0a" stroke="#EAB308" stroke-width="1"/>
-  <rect x="88" y="0.5" width="79.5" height="31" rx="5" fill="#EAB308"/>
-  <rect x="88" y="0.5" width="6" height="31" fill="#EAB308"/>
-  <text x="44.0" y="20" text-anchor="middle" fill="#FACC15" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="0.8">LINKEDIN</text>
-  <text x="128.0" y="20" text-anchor="middle" fill="#0a0a0a" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11" font-weight="800" letter-spacing="0.8">CONNECT</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="174" height="28" viewBox="0 0 174 28">
+  <rect width="174" height="28" rx="3" fill="#0a0a0a"/>
+  <rect x="102" width="72" height="28" rx="2" fill="#D4AF37"/>
+  <rect x="102" width="4" height="28" fill="#D4AF37"/>
+  <g transform="translate(10, 7)"><path fill="#FFFFFF" d="M12.5 0h-11C.7 0 0 .7 0 1.5v11c0 .8.7 1.5 1.5 1.5h11c.8 0 1.5-.7 1.5-1.5v-11C14 .7 13.3 0 12.5 0zM4.2 11.9H2.1V5.3h2.1v6.6zM3.1 4.4c-.7 0-1.2-.5-1.2-1.2s.5-1.2 1.2-1.2 1.2.5 1.2 1.2-.5 1.2-1.2 1.2zm8.8 7.5H9.8V8.7c0-.8 0-1.8-1.1-1.8s-1.2.8-1.2 1.7v3.3H5.4V5.3h2v.9h.1c.3-.5 1-1.1 2-1.1 2.1 0 2.5 1.4 2.5 3.2v3.6z"/></g>
+  <text x="62.0" y="18" text-anchor="middle" fill="#FFFFFF" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.8">LINKEDIN</text>
+  <text x="138.25" y="18" text-anchor="middle" fill="#0a0a0a" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8">CONNECT</text>
 </svg>

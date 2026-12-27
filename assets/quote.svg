@@ -2,15 +2,15 @@
   <defs>
     <linearGradient id="qBg" x1="0" y1="0" x2="720" y2="110" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0a0a0a" />
-      <stop offset="50%" stop-color="#171205" />
+      <stop offset="50%" stop-color="#141006" />
       <stop offset="100%" stop-color="#0a0a0a" />
     </linearGradient>
   </defs>
-  <rect x="1" y="1" width="718" height="108" rx="10" fill="url(#qBg)" stroke="#EAB308" stroke-opacity="0.65" stroke-width="1.5" />
+  <rect x="1" y="1" width="718" height="108" rx="10" fill="url(#qBg)" stroke="#D4AF37" stroke-opacity="0.65" stroke-width="1.5" />
   <text x="360" y="46" text-anchor="middle" fill="#F3F4F6" font-family="'Segoe UI', Inter, Roboto, sans-serif" font-size="17" font-style="italic">
     "First, solve the problem. Then, write the code — and make it count in the real world."
   </text>
-  <text x="360" y="78" text-anchor="middle" fill="#FACC15" font-family="'Fira Code', 'Courier New', monospace" font-size="13" font-weight="600" letter-spacing="2">
+  <text x="360" y="78" text-anchor="middle" fill="#D4AF37" font-family="'Fira Code', 'Courier New', monospace" font-size="13" font-weight="600" letter-spacing="2">
     — SABARINATHAN K • @sabarinathan1310
   </text>
 </svg>

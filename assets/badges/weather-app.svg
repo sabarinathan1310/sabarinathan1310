@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="208" height="32" viewBox="0 0 208 32">
-  <rect x="0.5" y="0.5" width="207" height="31" rx="6" fill="#0a0a0a" stroke="#EAB308" stroke-width="1"/>
-  <rect x="112" y="0.5" width="95.5" height="31" rx="5" fill="#EAB308"/>
-  <rect x="112" y="0.5" width="6" height="31" fill="#EAB308"/>
-  <text x="56.0" y="20" text-anchor="middle" fill="#FACC15" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="0.8">WEATHER APP</text>
-  <text x="160.0" y="20" text-anchor="middle" fill="#0a0a0a" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11" font-weight="800" letter-spacing="0.8">LIVE DEMO</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="190" height="28" viewBox="0 0 190 28">
+  <rect width="190" height="28" rx="3" fill="#0a0a0a"/>
+  <rect x="102" width="87" height="28" rx="2" fill="#D4AF37"/>
+  <rect x="102" width="4" height="28" fill="#D4AF37"/>
+  <text x="51.25" y="18" text-anchor="middle" fill="#FFFFFF" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.8">WEATHER APP</text>
+  <text x="146.25" y="18" text-anchor="middle" fill="#0a0a0a" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8">LIVE DEMO</text>
 </svg>

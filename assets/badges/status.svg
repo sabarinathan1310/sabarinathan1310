@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="192" height="32" viewBox="0 0 192 32">
-  <rect x="0.5" y="0.5" width="191" height="31" rx="6" fill="#0a0a0a" stroke="#EAB308" stroke-width="1"/>
-  <rect x="72" y="0.5" width="119.5" height="31" rx="5" fill="#18181b"/>
-  <rect x="72" y="0.5" width="6" height="31" fill="#18181b"/>
-  <text x="36.0" y="20" text-anchor="middle" fill="#9CA3AF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="0.8">STATUS</text>
-  <text x="132.0" y="20" text-anchor="middle" fill="#4ADE80" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11" font-weight="800" letter-spacing="0.8">OPEN TO WORK</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="175" height="24" viewBox="0 0 175 24">
+  <rect width="175" height="24" rx="3" fill="#0a0a0a"/>
+  <rect x="65" width="110" height="24" rx="2" fill="#141414"/>
+  <rect x="65" width="4" height="24" fill="#141414"/>
+  <text x="32.5" y="16" text-anchor="middle" fill="#9CA3AF" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.8">STATUS</text>
+  <text x="120.0" y="16" text-anchor="middle" fill="#4ADE80" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8">OPEN TO WORK</text>
 </svg>

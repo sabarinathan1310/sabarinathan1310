@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="104" height="32" viewBox="0 0 104 32">
-  <rect x="0.5" y="0.5" width="103" height="31" rx="6" fill="#0a0a0a" stroke="#EAB308" stroke-width="1"/>
-  <text x="52.0" y="20" text-anchor="middle" fill="#FACC15" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="0.8">UIPATH RPA</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="95" height="28" viewBox="0 0 95 28">
+  <rect width="95" height="28" rx="3" fill="#0a0a0a"/>
+  <rect x="0.5" y="0.5" width="94" height="27" rx="3" fill="none" stroke="#D4AF37" stroke-opacity="0.7" stroke-width="1"/>
+  <text x="47.5" y="18" text-anchor="middle" fill="#D4AF37" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.8">UIPATH RPA</text>
 </svg>

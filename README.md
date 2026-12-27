@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/sabarinathan1310">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=1000&color=FACC15&center=true&vCenter=true&multiline=false&width=620&height=42&lines=Hi%20there!%20I'm%20Sabarinathan%20K%20%F0%9F%91%8B;Computer%20Science%20Engineer%20(B.E.%20CSE)%20%F0%9F%8E%93;Aspiring%20Web%20Developer%20%26%20Python%20Enthusiast%20%F0%9F%92%BB;Building%20AI%20%26%20Real-World%20Software%20Solutions%20%F0%9F%A4%96;Available%20for%20Internships%20%26%20IT%20Roles%20%E2%9A%A1" width="620" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=1000&color=D4AF37&center=true&vCenter=true&multiline=false&width=620&height=42&lines=Hi%20there!%20I'm%20Sabarinathan%20K%20%F0%9F%91%8B;Computer%20Science%20Engineer%20(B.E.%20CSE)%20%F0%9F%8E%93;Aspiring%20Web%20Developer%20%26%20Python%20Enthusiast%20%F0%9F%92%BB;Building%20AI%20%26%20Real-World%20Software%20Solutions%20%F0%9F%A4%96;Available%20for%20Internships%20%26%20IT%20Roles%20%E2%9A%A1" width="620" alt="Typing SVG" />
   </a>
 </p>
 
@@ -27,7 +27,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sabarinathan1310&label=PROFILE%20VIEWS&color=eab308&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=sabarinathan1310&label=PROFILE%20VIEWS&color=D4AF37&style=for-the-badge" alt="Profile Views" />
 </p>
 
 ---
@@ -35,7 +35,7 @@
 <h2 align="center">⭐ About Me</h2>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3000&pause=1000&color=FDE047&center=true&vCenter=true&multiline=false&width=600&height=28&lines=Driven+by+curiosity.+Building+for+impact.+Growing+every+day." width="600" alt="Typing Quote" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3000&pause=1000&color=F3E5AB&center=true&vCenter=true&multiline=false&width=600&height=28&lines=Driven+by+curiosity.+Building+for+impact.+Growing+every+day." width="600" alt="Typing Quote" />
 </p>
 
 <p align="center">
@@ -171,13 +171,13 @@
 <h2 align="center">📊 GitHub Analytics &amp; Activity</h2>
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats-fast.vercel.app/api?username=sabarinathan1310&show_icons=true&bg_color=0a0a0a&title_color=FACC15&text_color=f3f4f6&icon_color=FACC15&border_color=EAB308&border_radius=8" alt="GitHub Stats" />
+  <img height="175" src="https://github-readme-stats-fast.vercel.app/api?username=sabarinathan1310&show_icons=true&bg_color=0a0a0a&title_color=D4AF37&text_color=f3f4f6&icon_color=D4AF37&border_color=D4AF37&border_radius=8" alt="GitHub Stats" />
   &nbsp;&nbsp;
-  <img height="175" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=sabarinathan1310&layout=compact&bg_color=0a0a0a&title_color=FACC15&text_color=f3f4f6&border_color=EAB308&border_radius=8" alt="Top Languages" />
+  <img height="175" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=sabarinathan1310&layout=compact&bg_color=0a0a0a&title_color=D4AF37&text_color=f3f4f6&border_color=D4AF37&border_radius=8" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img width="800" src="https://github-readme-activity-graph.vercel.app/graph?username=sabarinathan1310&bg_color=0a0a0a&color=FACC15&line=EAB308&point=FFFFFF&area=true&hide_border=false&border_color=EAB308&radius=8" alt="GitHub Activity Graph" />
+  <img width="800" src="https://github-readme-activity-graph.vercel.app/graph?username=sabarinathan1310&bg_color=0a0a0a&color=D4AF37&line=D4AF37&point=FFFFFF&area=true&hide_border=false&border_color=D4AF37&radius=8" alt="GitHub Activity Graph" />
 </p>
 
 <p align="center">

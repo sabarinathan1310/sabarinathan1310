@@ -1,7 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="216" height="32" viewBox="0 0 216 32">
-  <rect x="0.5" y="0.5" width="215" height="31" rx="6" fill="#0a0a0a" stroke="#EAB308" stroke-width="1"/>
-  <rect x="96" y="0.5" width="119.5" height="31" rx="5" fill="#18181b"/>
-  <rect x="96" y="0.5" width="6" height="31" fill="#18181b"/>
-  <text x="48.0" y="20" text-anchor="middle" fill="#FACC15" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="0.8">PORTFOLIO</text>
-  <text x="156.0" y="20" text-anchor="middle" fill="#FACC15" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11" font-weight="800" letter-spacing="0.8">ALL PROJECTS</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="219" height="28" viewBox="0 0 219 28">
+  <rect width="219" height="28" rx="3" fill="#0a0a0a"/>
+  <rect x="109" width="110" height="28" rx="2" fill="#141414"/>
+  <rect x="109" width="4" height="28" fill="#141414"/>
+  <g transform="translate(10, 7)"><path fill="#FFFFFF" d="M7 0L13.5 3.8v7.4L7 14 0.5 11.2V3.8L7 0zm0 2.1L2.3 4.8v4.4L7 11.9l4.7-2.7V4.8L7 2.1z"/></g>
+  <text x="65.75" y="18" text-anchor="middle" fill="#FFFFFF" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.8">PORTFOLIO</text>
+  <text x="164.5" y="18" text-anchor="middle" fill="#D4AF37" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8">ALL PROJECTS</text>
 </svg>
