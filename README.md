@@ -186,6 +186,14 @@
 
 ---
 
+<h2 align="center">⚡ Contribution Journey</h2>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sabarinathan1310/sabarinathan1310/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Gold Contribution Snake Animation" />
+</p>
+
+---
+
 <h2 align="center">📬 Let's Connect &amp; Collaborate</h2>
 
 <p align="center"><i>Whether you're hiring for software engineering roles, exploring project collaboration, or just want to say hello — my inbox is always open!</i></p>
