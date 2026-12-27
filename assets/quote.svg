@@ -1,0 +1,16 @@
+<svg width="720" height="110" viewBox="0 0 720 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="qBg" x1="0" y1="0" x2="720" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0a0a0a" />
+      <stop offset="50%" stop-color="#140808" />
+      <stop offset="100%" stop-color="#0a0a0a" />
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="718" height="108" rx="10" fill="url(#qBg)" stroke="#EF4444" stroke-opacity="0.6" stroke-width="1.5" />
+  <text x="360" y="46" text-anchor="middle" fill="#F3F4F6" font-family="'Segoe UI', Inter, Roboto, sans-serif" font-size="17" font-style="italic">
+    "First, solve the problem. Then, write the code — and make it count in the real world."
+  </text>
+  <text x="360" y="78" text-anchor="middle" fill="#EF4444" font-family="'Fira Code', 'Courier New', monospace" font-size="13" font-weight="600" letter-spacing="2">
+    — SABARINATHAN K • @sabarinathan1310
+  </text>
+</svg>
