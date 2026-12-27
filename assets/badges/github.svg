@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="32" viewBox="0 0 144 32">
+  <rect x="0.5" y="0.5" width="143" height="31" rx="6" fill="#0a0a0a" stroke="#EAB308" stroke-width="1"/>
+  <rect x="72" y="0.5" width="71.5" height="31" rx="5" fill="#18181b"/>
+  <rect x="72" y="0.5" width="6" height="31" fill="#18181b"/>
+  <text x="36.0" y="20" text-anchor="middle" fill="#FACC15" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="0.8">GITHUB</text>
+  <text x="108.0" y="20" text-anchor="middle" fill="#FACC15" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11" font-weight="800" letter-spacing="0.8">FOLLOW</text>
+</svg>

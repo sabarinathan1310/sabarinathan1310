@@ -10,19 +10,19 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sabariengineer" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-EAB308?style=for-the-badge&logo=linkedin&logoColor=black&labelColor=0a0a0a" alt="LinkedIn" />
+    <img src="assets/badges/linkedin.svg" alt="LinkedIn" />
   </a>
   &nbsp;
   <a href="https://sabari-k.netlify.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-EAB308?style=for-the-badge&logo=netlify&logoColor=black&labelColor=0a0a0a" alt="Portfolio" />
+    <img src="assets/badges/portfolio.svg" alt="Portfolio" />
   </a>
   &nbsp;
   <a href="mailto:k.sabari.developer@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EAB308?style=for-the-badge&logo=gmail&logoColor=black&labelColor=0a0a0a" alt="Email" />
+    <img src="assets/badges/email.svg" alt="Email" />
   </a>
   &nbsp;
   <a href="https://github.com/sabarinathan1310" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-Follow-111111?style=for-the-badge&logo=github&logoColor=FACC15&labelColor=0a0a0a" alt="GitHub" />
+    <img src="assets/badges/github.svg" alt="GitHub" />
   </a>
 </p>
 
@@ -48,11 +48,11 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-🟢_Available_for_IT_Roles-111111?style=flat-square" alt="Status" />
+  <img src="assets/badges/status.svg" alt="Status" />
   &nbsp;
-  <img src="https://img.shields.io/badge/Degree-B.E._Computer_Science-EAB308?style=flat-square&logoColor=black" alt="Degree" />
+  <img src="assets/badges/degree.svg" alt="Degree" />
   &nbsp;
-  <img src="https://img.shields.io/badge/Location-Tamil_Nadu_(Open_to_Relocate)-111111?style=flat-square" alt="Location" />
+  <img src="assets/badges/location.svg" alt="Location" />
 </p>
 
 <p align="center">
@@ -94,11 +94,11 @@
   <p><i>An AI-powered facial recognition system built with Python, OpenCV, and deep learning to detect and match missing persons from images across varied lighting conditions.</i></p>
   <p>
     <a href="https://github.com/sabarinathan1310/Finding-Missing-Person-Using-AI" target="_blank">
-      <img src="https://img.shields.io/badge/Source%20Code-💻%20View%20Repository-EAB308?style=for-the-badge&logo=github&logoColor=black&labelColor=0a0a0a" alt="Source Code" />
+      <img src="assets/badges/source-code.svg" alt="Source Code" />
     </a>
     &nbsp;&nbsp;
     <a href="https://sabari-k.netlify.app/" target="_blank">
-      <img src="https://img.shields.io/badge/Portfolio-🚀%20Explore%20All%20Projects-111111?style=for-the-badge&logo=netlify&logoColor=FACC15&labelColor=0a0a0a" alt="Portfolio" />
+      <img src="assets/badges/explore-projects.svg" alt="Portfolio" />
     </a>
   </p>
 </td>
@@ -109,15 +109,15 @@
   <p><i>Interactive frontend &amp; React applications deployed on Vercel and Netlify — including a real-time Weather App, Advice Generator, and QR Code Generator.</i></p>
   <p>
     <a href="https://weatherzzz.vercel.app" target="_blank">
-      <img src="https://img.shields.io/badge/Weather%20App-Live%20Demo-EAB308?style=for-the-badge&logo=vercel&logoColor=black&labelColor=0a0a0a" alt="Weather App" />
+      <img src="assets/badges/weather-app.svg" alt="Weather App" />
     </a>
     &nbsp;&nbsp;
     <a href="https://advissor.vercel.app" target="_blank">
-      <img src="https://img.shields.io/badge/Adviser%20App-Live%20Demo-111111?style=for-the-badge&logo=react&logoColor=FACC15&labelColor=0a0a0a" alt="Adviser App" />
+      <img src="assets/badges/adviser-app.svg" alt="Adviser App" />
     </a>
     &nbsp;&nbsp;
     <a href="https://qrcodegeneratorz.netlify.app/" target="_blank">
-      <img src="https://img.shields.io/badge/QR%20Generator-Live%20Demo-EAB308?style=for-the-badge&logo=netlify&logoColor=black&labelColor=0a0a0a" alt="QR Generator" />
+      <img src="assets/badges/qr-generator.svg" alt="QR Generator" />
     </a>
   </p>
 </td>
@@ -157,13 +157,13 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/SQL-0a0a0a?style=for-the-badge&logo=mysql&logoColor=FACC15" alt="SQL" />
+  <img src="assets/badges/sql.svg" alt="SQL" />
   &nbsp;
-  <img src="https://img.shields.io/badge/Pygame-0a0a0a?style=for-the-badge&logo=python&logoColor=FACC15" alt="Pygame" />
+  <img src="assets/badges/pygame.svg" alt="Pygame" />
   &nbsp;
-  <img src="https://img.shields.io/badge/UiPath%20RPA-0a0a0a?style=for-the-badge&logo=uipath&logoColor=FACC15" alt="UiPath RPA" />
+  <img src="assets/badges/uipath.svg" alt="UiPath RPA" />
   &nbsp;
-  <img src="https://img.shields.io/badge/MS%20Excel-0a0a0a?style=for-the-badge&logo=microsoftexcel&logoColor=FACC15" alt="MS Excel" />
+  <img src="assets/badges/excel.svg" alt="MS Excel" />
 </p>
 
 ---
@@ -196,7 +196,7 @@
   <a href="https://www.linkedin.com/in/sabariengineer" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin" width="60" height="60" alt="LinkedIn" />
     <br /><br />
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-EAB308?style=for-the-badge&logo=linkedin&logoColor=black&labelColor=0a0a0a" alt="LinkedIn" />
+    <img src="assets/badges/linkedin.svg" alt="LinkedIn" />
   </a>
   <br />
   <sub><b>Professional Network</b></sub>
@@ -205,7 +205,7 @@
   <a href="https://sabari-k.netlify.app/" target="_blank">
     <img src="https://skillicons.dev/icons?i=netlify" width="60" height="60" alt="Portfolio" />
     <br /><br />
-    <img src="https://img.shields.io/badge/Portfolio-Visit_Site-EAB308?style=for-the-badge&logo=netlify&logoColor=black&labelColor=0a0a0a" alt="Portfolio" />
+    <img src="assets/badges/portfolio.svg" alt="Portfolio" />
   </a>
   <br />
   <sub><b>Projects &amp; Certifications</b></sub>
@@ -214,7 +214,7 @@
   <a href="mailto:k.sabari.developer@gmail.com">
     <img src="https://skillicons.dev/icons?i=gmail" width="60" height="60" alt="Gmail" />
     <br /><br />
-    <img src="https://img.shields.io/badge/Email-Contact_Me-EAB308?style=for-the-badge&logo=gmail&logoColor=black&labelColor=0a0a0a" alt="Email" />
+    <img src="assets/badges/email.svg" alt="Email" />
   </a>
   <br />
   <sub><b>Direct Collaboration</b></sub>
