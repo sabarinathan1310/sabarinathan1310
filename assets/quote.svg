@@ -1,16 +1,36 @@
-<svg width="720" height="110" viewBox="0 0 720 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="720" height="120" viewBox="0 0 720 120" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="qBg" x1="0" y1="0" x2="720" y2="110" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0a0a0a" />
+    <linearGradient id="qBg" x1="0" y1="0" x2="720" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080808" />
       <stop offset="50%" stop-color="#141006" />
-      <stop offset="100%" stop-color="#0a0a0a" />
+      <stop offset="100%" stop-color="#080808" />
     </linearGradient>
+    <radialGradient id="qGlow" cx="50%" cy="100%" r="70%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#080808" stop-opacity="0" />
+    </radialGradient>
   </defs>
-  <rect x="1" y="1" width="718" height="108" rx="10" fill="url(#qBg)" stroke="#D4AF37" stroke-opacity="0.65" stroke-width="1.5" />
-  <text x="360" y="46" text-anchor="middle" fill="#F3F4F6" font-family="'Segoe UI', Inter, Roboto, sans-serif" font-size="17" font-style="italic">
+
+  <!-- Card background & subtle border -->
+  <rect x="1" y="1" width="718" height="118" rx="6" fill="url(#qBg)" stroke="#D4AF37" stroke-opacity="0.55" stroke-width="1" />
+  <rect x="1" y="1" width="718" height="118" rx="6" fill="url(#qGlow)" />
+
+  <!-- Corner brackets -->
+  <path d="M10 24 L10 10 L24 10" stroke="#D4AF37" stroke-width="1.8" stroke-linecap="square" />
+  <path d="M696 10 L710 10 L710 24" stroke="#D4AF37" stroke-width="1.8" stroke-linecap="square" />
+  <path d="M10 96 L10 110 L24 110" stroke="#D4AF37" stroke-width="1.8" stroke-linecap="square" />
+  <path d="M696 110 L710 110 L710 96" stroke="#D4AF37" stroke-width="1.8" stroke-linecap="square" />
+
+  <!-- Stylized opening quote mark -->
+  <text x="28" y="50" fill="#D4AF37" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="700">“</text>
+
+  <!-- Quote text -->
+  <text x="368" y="56" text-anchor="middle" fill="#F3F4F6" font-family="'Segoe UI', Inter, Roboto, sans-serif" font-size="14.5" font-weight="600" font-style="italic">
     "First, solve the problem. Then, write the code — and make it count in the real world."
   </text>
-  <text x="360" y="78" text-anchor="middle" fill="#D4AF37" font-family="'Fira Code', 'Courier New', monospace" font-size="13" font-weight="600" letter-spacing="2">
+
+  <!-- Right-aligned attribution -->
+  <text x="692" y="92" text-anchor="end" fill="#D4AF37" font-family="'Fira Code', 'Courier New', monospace" font-size="12" font-weight="600" letter-spacing="0.8">
     — SABARINATHAN K • @sabarinathan1310
   </text>
 </svg>
