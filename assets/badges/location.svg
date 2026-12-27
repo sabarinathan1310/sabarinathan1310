@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="227" height="24" viewBox="0 0 227 24">
-  <rect width="227" height="24" rx="3" fill="#0a0a0a"/>
-  <rect x="80" width="147" height="24" rx="2" fill="#141414"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="302" height="24" viewBox="0 0 302 24">
+  <rect width="302" height="24" rx="3" fill="#0a0a0a"/>
+  <rect x="80" width="222" height="24" rx="2" fill="#141414"/>
   <rect x="80" width="4" height="24" fill="#141414"/>
   <text x="40.0" y="16" text-anchor="middle" fill="#9CA3AF" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.8">LOCATION</text>
-  <text x="153.75" y="16" text-anchor="middle" fill="#F3F4F6" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8">TAMIL NADU, INDIA</text>
+  <text x="191.25" y="16" text-anchor="middle" fill="#F3F4F6" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8">ARIYALUR (OPEN TO RELOCATE)</text>
 </svg>

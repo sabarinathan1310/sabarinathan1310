@@ -43,7 +43,7 @@
 </p>
 
 <p align="center">
-  Hey! I'm <b>Sabarinathan K</b>, a <b>Computer Science &amp; Engineering graduate (B.E. CSE, 2026)</b> from Oxford Engineering College, Trichy (Anna University), based in Tamil Nadu, India.<br />
+  Hey! I'm <b>Sabarinathan K</b>, a <b>Computer Science &amp; Engineering graduate (B.E. CSE, 2026)</b> from Oxford Engineering College, Trichy (Anna University), based in Ariyalur, Tamil Nadu, India (Open to Relocate).<br />
   I build practical software across <b>Python, Java, React, JavaScript, and SQL</b> — ranging from AI-powered facial recognition systems to responsive web applications and interactive games.
 </p>
 
@@ -177,7 +177,7 @@
 </p>
 
 <p align="center">
-  <img width="800" src="https://github-readme-activity-graph.vercel.app/graph?username=sabarinathan1310&bg_color=0a0a0a&color=D4AF37&line=D4AF37&point=FFFFFF&area=true&hide_border=false&border_color=D4AF37&radius=8" alt="GitHub Activity Graph" />
+  <img width="480" src="https://github-readme-streak-stats.herokuapp.com/?user=sabarinathan1310&theme=dark&hide_border=false&border=D4AF37&background=0a0a0a&ring=D4AF37&fire=D4AF37&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=D4AF37&sideLabels=D4AF37&dates=9CA3AF" alt="GitHub Streak" />
 </p>
 
 <p align="center">
