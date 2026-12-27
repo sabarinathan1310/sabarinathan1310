@@ -131,7 +131,7 @@
 <p align="center"><b>Core Programming Languages</b></p>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,java,c,js,html,css&theme=dark" width="380" alt="Languages" />
+    <img src="https://skillicons.dev/icons?i=py,java,js,html,css&theme=dark" width="320" alt="Languages" />
   </a>
 </p>
 
@@ -145,7 +145,7 @@
 <p align="center"><b>Databases, Cloud &amp; Developer Tools</b></p>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,netlify,vercel&theme=dark" width="380" alt="Databases and Tools" />
+    <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,postman,docker,netlify,vercel&theme=dark" width="500" alt="Databases and Tools" />
   </a>
 </p>
 
