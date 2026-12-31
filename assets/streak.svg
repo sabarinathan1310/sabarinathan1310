@@ -16,7 +16,7 @@
   <path d="M247.5 26 C249.5 30 253 32 253 36.5 C253 39.8 250.5 42 247.5 42 C244.5 42 242 39.8 242 36.5 C242 34 243.5 31.5 245 30 C245 32 246.2 33 247 33 C246.2 30.5 246.5 28 247.5 26 Z" fill="#D4AF37"/>
   <text x="247.5" y="79" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="28" font-weight="700">0</text>
   <text x="247.5" y="128" text-anchor="middle" fill="#D4AF37" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="700">Current Streak</text>
-  <text x="247.5" y="150" text-anchor="middle" fill="#9CA3AF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5">Dec 30</text>
+  <text x="247.5" y="150" text-anchor="middle" fill="#9CA3AF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5">Dec 31</text>
 
   <!-- Right: Longest Streak -->
   <text x="412.5" y="84" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="28" font-weight="700">4</text>
